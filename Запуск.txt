@@ -1,0 +1,29 @@
+composer install
+
+composer install --no-scripts
+composer dump-autoload
+
+copy .env.example .env
+
+php artisan key:generate
+
+php artisan migrate
+
+php artisan migrate --seed
+
+npm install
+
+php artisan storage:link
+
+Для очистки кэша:
+php artisan cache:clear
+php artisan config:clear
+php artisan route:clear
+php artisan view:clear
+
+# Оптимизация загрузки
+php artisan optimize
+
+# Кэширование роутов и конфигов
+php artisan config:cache
+php artisan route:cache
